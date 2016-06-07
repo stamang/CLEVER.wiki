@@ -5,16 +5,20 @@ Example: processNotes.py will transform the MIMIC notes to CCLEVER format, cleve
      cd clever/src/step1/
      python processMimic.py
 
-2) Build a word embedding model for corpus-driven term expansion.  This is described as Step 1 in the CLEVER framework, Terminology Construction.  First, compile word2vec.
-
-     cd clever/res/embed/word2vec/
-     make
-
-*malloc.c is a non-standard header file and you may need to update the library to stdlib.c or remove it for compilation
-
-Then, use the clinical_phrases.sh code to normalize the corpus and learn a neural language model of the corpus.  To run the model, which returns the 25 nearest neighbors to a query term in a high-dimensional vector space, based on distributional semantics.
+2) Build a word embedding model for corpus-driven term expansion.  This is described as Step 1 in the CLEVER framework, Terminology Construction.  First, compile word2vec.  
 
      cd clever/src/step1/word2vec
+     make
+
+*malloc.c is a non-standard header file and you may need to update the library to stdlib.c or remove it for compilation.
+
+Then, use the clinical_phrases.sh code to normalize the corpus and learn a neural language model of the corpus.  
+
+     cd clever/src/step1/
+     ./clinical_phrases.sh
+
+3) Use the word embedding model to enrich UMLS derived terms for clinical text analysis.  To run the model, which returns the 25 nearest neighbors to a query term in a high-dimensional vector space, based on distributional semantics
+
      ./distance vector-phrase.bin
 
-3) Use the word embedding model to enrich UMLS derrived terms for clincial text analysis.  Combine the task-specific terminology with CELVER's base terminology and place your dictionary here: clever/res/dicts
+Use the word embedding model to enrich UMLS derived terms for clinical text analysis.  Combine the task-specific terminology with CELVER's base terminology and place your dictionary here: clever/res/dicts
