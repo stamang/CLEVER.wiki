@@ -1,5 +1,7 @@
 1) Run CLEVER's tagging and sequencing script.  In your project directory, create a project name for storing output. For example, the pqrs output directories are located in the "pqrs" directory here: /proj/pqrs/.  The "--output" parameter of the script is used to indicate the directory name consist.  The example below targets the "DEM", "ADVP" and "UI" word classes and writes annotations to the /proj/pqrs/dem output directory for further processing. 
 
+     python sequencer.py --lexicon ../../res/dicts/clever_terminology.txt --section-headers ../../res/headers.txt --main-targets DRECUR,LRECUR,MBC,ADVP,METS --snippet-length 125 --snippets --notes ../../res/corpus/testnotes_formatted.txt --workers 2 --output ../../proj/pqrs/mbc --left-gram-context 3 --right-gram-context 2 
+    
      python sequencer.py --lexicon ../../res/dicts/clever_terminology.txt --section-headers ../../res/headers.txt --main-targets DEM --snippet-length 125 --snippets --notes ../../res/corpus/testnotes_formatted.txt --workers 2 --output ../../proj/pqrs/dem --left-gram-context 3 --right-gram-context 2
 
      python sequencer.py --lexicon ../../res/dicts/clever_terminology.txt --section-headers ../../res/headers.txt --main-targets ADVP --snippet-length 125 --snippets --notes ../../res/corpus/testnotes_formatted.txt --workers 2 --output ../../proj/pqrs/advp --left-gram-context 3 --right-gram-context 2
