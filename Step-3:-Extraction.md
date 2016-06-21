@@ -8,9 +8,9 @@ If they don't exist, create the following directories:
      clever/proj/[pjtname]/ptseq
      clever/proj/[pjtname]/labeled
 
-Then run getCleverXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/seq directory.
+Then run getAntsXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/seq directory.
 
-     python clever/src/step3/getCleverXpt.py
+     python clever/src/step3/getAntsXpt.py
 
 
 
