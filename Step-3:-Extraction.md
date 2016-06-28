@@ -1,4 +1,4 @@
-## Patient-level Sequence Extraction
+## Patient-level Candidate Events
 
 Now, track down the directory where you printed the annotations for your M (number of target classes) targets and cd there.
 
@@ -27,7 +27,7 @@ You should see the patient-level output printed here:
 
      clever/proj/[pjtname]/ptseq
 
-
+## Patient-level Event Labeling
 
 
 
