@@ -2,22 +2,21 @@
 
 Now, track down the directory where you printed the annotations for your M (number of target classes) targets and cd there.
 
-     clever/proj/[projectname]/[target0]
-     clever/proj/[projectname]/[target1]
-     clever/proj/[projectname]/[target...]
-     clever/proj/[projectname]/[targetM]
+     clever/proj/[projectname]/ants/[target0]
+     clever/proj/[projectname]/ants/[target1]
+     clever/proj/[projectname]/ants/[target...]
+     clever/proj/[projectname]/ants/[targetM]
 
-Mine are here: 
+For example, the PQRS directories for our example can be found here: 
 
-     clever/proj/pqrs/advp
-     clever/proj/pqrs/drecur
-     clever/proj/pqrs/lrecur
+     clever/proj/pqrs/ants/advp
+     clever/proj/pqrs/ants/drecur
+     clever/proj/pqrs/ants/lrecur
      ...
 
-If they don't exist, create the following directories:
+If it doesn't exist, create the following directory:
 
-     clever/proj/[pjtname]/ptseq
-     clever/proj/[pjtname]/labeled
+     clever/proj/[pjtname]/ptseq     #the "ptseq" directory stored temporally ordered patient-level candidate events represented by the intermediate event schema
 
 Then run getAntsXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/seq directory.
 
@@ -29,9 +28,16 @@ You should see the patient-level output printed here:
 
 ## Patient-level Event Labeling
 
-Create directories for each target classes labeled output:
+If it doesn't exist, create the following directory for storing labeled event output:
 
-     mkdir clever/proj/[pjtname]/labeled/[targets]
+     clever/proj/[pjtname]/labeled   #for labeled patient-level events
+
+Create directories to store the labeled output for each not target class:
+
+     mkdir clever/proj/[pjtname]/labeled/[target0]
+     mkdir clever/proj/[pjtname]/labeled/[target1]
+     mkdir clever/proj/[pjtname]/labeled/[...]
+     mkdir clever/proj/[pjtname]/labeled/[targetM]
 
 Then run your CLEVER rule.  An example metastatic breast cancer status extractor for patients with a primary breast tumor can be found here:
 
