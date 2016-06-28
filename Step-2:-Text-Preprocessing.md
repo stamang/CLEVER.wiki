@@ -28,5 +28,3 @@ Breaking down this parameters of sequencer.py:
           --output ../../proj/pqrs/ants/ui                         #output path for annotations
           --left-gram-context 3                                    #size of left n-gram context
           --right-gram-context 2                                   #size of right n-gram context
-
-2) Optional: getTargets.py can be used to collect target terms for a select sample of patients and uses helperFcns.py
