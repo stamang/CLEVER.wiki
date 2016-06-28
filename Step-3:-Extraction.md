@@ -34,7 +34,7 @@ If it doesn't exist, create the following directory:
 
      clever/proj/[pjtname]/ptseq     #the "ptseq" directory stored temporally ordered patient-level candidate events represented by the intermediate event schema
 
-Then run getAntsXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/seq directory.
+Then run getAntsXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/ants directory.
 
      python clever/src/step3/getAntsXpt.py
 
