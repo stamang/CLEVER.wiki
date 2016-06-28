@@ -36,7 +36,8 @@ If it doesn't exist, create the following directory:
 
 Then run getAntsXpt.py to aggregate annotations by patient into the clever/proj/[pjtname]/ants directory.
 
-     python clever/src/step3/getAntsXpt.py
+     python getAntsXPt.py [terminology] [project name]
+     python getAntsXPt.py ../../res/dicts/custom/pqrs_terminology.txt pqrs
 
 You should see the patient-level output printed here:
 
