@@ -43,6 +43,12 @@ You should see the patient-level output printed here:
 
      clever/proj/[pjtname]/ptseq
 
+## CLEVER Rules
+
+Now, you are ready to create your CLEVER rule!  You execute it next.  You should create one rule execution file for each extractor, even if it must consider multiple target classes.  More on developing CLEVER rules and using them for weakly supervision the training of a statistical extractor can be found in our manuscripts.  An example of a rule execution files for extracting metastatic status for primary BC patients is here:  
+
+     python clever/src/step4/mbcClassRule.py 
+
 ## Patient-level Event Labeling
 
 If it doesn't exist, create the following directory for storing labeled event output:
