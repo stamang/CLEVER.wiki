@@ -13,6 +13,20 @@ For example, the PQRS directories for our example can be found here:
      clever/proj/pqrs/ants/drecur
      clever/proj/pqrs/ants/lrecur
      ...
+Make sure your annotations appear in the directories.  For example, for our "advp" target class, we see the following files in clever/proj/ants/advp:
+
+     extraction-21891.tsv            # ants for the target class
+     extraction-21892.tsv
+     discover-21891.tsv	             # right and left side of snippet for further processing by Lexigram's Discover or another biomedical concept extraction tool
+     discover-21892.tsv	
+     context-left-21892.tsv          # for each candidate event, the LEFT context of the target as indicated in the sequencer.py script (set as trigram)
+     context-left-21891.tsv
+     context-left-stats.tsv          # stats on frequency of trigram, sorted by frequency
+     context-right-21892.tsv	     # for each candidate event, the RIGHT context on the target as indicated in the sequencer.py script (set as bigram)
+     context-right-21891.tsv
+     context-right-stats.tsv         # stats on frequency of bigrams to the RIGHT of the target, sorted by frequency
+
+
 
 If it doesn't exist, create the following directory:
 
