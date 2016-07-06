@@ -1,4 +1,4 @@
-CLEVER's demo, an application designed for quality measurement event detection, has four steps.  Since the original study data is not available for distribution, our demo works off MIMIC test notes.  However, MIMIC data is ICU-specific and our application is designed to leverage all types of note types found in modern .EHRs
+CLEVER's demo, an application designed for quality measurement event detection, has four steps.  Since the original study data is not available for distribution, our demo works off MIMIC test notes.  However, MIMIC data is ICU-specific and our application is designed to leverage all types of note types found in modern EHRs
 
 ##Step 1##
 The first step is terminology construction.  This step involves identifying the key concepts required for detecting a clinical events that is associated with an increase in a quality measure's numerator or denominator.    Then, after using biomedical language resources (i.e., the UMLS and the SPECIALIST Lexicon) to identify a set of biomedical “seed” terms, we used a phrase embedding model to bootstrap a terminology tailored for automatically detecting our events of interest from clinical text.  
